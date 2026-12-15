@@ -1,0 +1,5 @@
+{
+  "name": "spring-react-agent-skills",
+  "version": "1.0.0",
+  "description": "Curated agent skills for Java, Spring Boot and React: debugging, TDD, review, JPA, REST, security, UI and browser testing."
+}

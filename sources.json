@@ -1,0 +1,202 @@
+{
+  "skills": [
+    {
+      "name": "ponytail",
+      "pack": "core",
+      "repo": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail",
+      "licence": "MIT",
+      "sha256": "259d7dd03ea053edaab463c340091e816ab1f08e8e67a1fb9e297179daa1a91e"
+    },
+    {
+      "name": "ponytail-review",
+      "pack": "core",
+      "repo": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail-review",
+      "licence": "MIT",
+      "sha256": "3b73c82773477816b39113f751512dceff28be2299006f3e35d9996426b524de"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "pack": "core",
+      "repo": "mattpocock/skills",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "path": "skills/engineering/diagnosing-bugs",
+      "licence": "MIT",
+      "sha256": "f41d3ad5f4f996a790596e877fcfc0288137dc9691d45df6da7b13e7c7888599"
+    },
+    {
+      "name": "tdd",
+      "pack": "core",
+      "repo": "mattpocock/skills",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "path": "skills/engineering/tdd",
+      "licence": "MIT",
+      "sha256": "5f31be1a9a4dc47e0804524530f60cc0b5be9b311273330e0ca1db2aa81711d3"
+    },
+    {
+      "name": "codebase-design",
+      "pack": "core",
+      "repo": "mattpocock/skills",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "path": "skills/engineering/codebase-design",
+      "licence": "MIT",
+      "sha256": "fdf08f2dac42166a2653b145d6cfd617b813f40a56dcdc116e2f99aa8c2095cd"
+    },
+    {
+      "name": "code-review-and-quality",
+      "pack": "core",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/code-review-and-quality",
+      "licence": "MIT",
+      "sha256": "333b0ad39dced724de47dece7a62a5f35a884ae42c3edee702f2dcee12d59979"
+    },
+    {
+      "name": "spring-data-jpa",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/spring-data-jpa",
+      "licence": "MIT",
+      "sha256": "8c731fa2b1604f7773e0a31142e1bb032e290afdec050fa56cc557eb11a54be5"
+    },
+    {
+      "name": "rest-api-conventions",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/rest-api-conventions",
+      "licence": "MIT",
+      "sha256": "67789722fbc78acf540165b333c1aabbf27ca61fbbfc7d8add1300ac23944928"
+    },
+    {
+      "name": "problem-details-rfc9457",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/problem-details-rfc9457",
+      "licence": "MIT",
+      "sha256": "f7f48c45d0845847e14d4745abc737568ee85721746449aa5b1a64a83cc8e413"
+    },
+    {
+      "name": "transactional-patterns",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/transactional-patterns",
+      "licence": "MIT",
+      "sha256": "9ed98fa308714d38a8d01e8e6bf984fefe38bf8c4d934272c6965af1aa2438d2"
+    },
+    {
+      "name": "testing-pyramid",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/testing-pyramid",
+      "licence": "MIT",
+      "sha256": "5b6970b0229f17cb33b6cc96914a2e3a8bffc10dfc9a1714db1a30d421634980"
+    },
+    {
+      "name": "spring-security-review",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/spring-security-review",
+      "licence": "MIT",
+      "sha256": "4773203560aa8555ff3ecef78d4adac4bfebe083b0eec973be95103bd967e5dd"
+    },
+    {
+      "name": "spring-boot-verification",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/spring-boot-verification",
+      "licence": "MIT",
+      "sha256": "50db8723280d534fb03eb2a3be58fe5b1361259be31a4343f6f6158872910331"
+    },
+    {
+      "name": "resilience-retry",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/resilience-retry",
+      "licence": "MIT",
+      "sha256": "f1a25de473f1a14e3cea075d52301547f364dedb7c5e128f6c1832d39474198b"
+    },
+    {
+      "name": "idempotency-patterns",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/idempotency-patterns",
+      "licence": "MIT",
+      "sha256": "a4ed72879ab95152aa87052e3daacf9952df1b71faf93b1c2e3e58c683b21946"
+    },
+    {
+      "name": "event-driven-messaging",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/event-driven-messaging",
+      "licence": "MIT",
+      "sha256": "c12facd83db1c2ae86310efe4d0baebd7abea33aa49bcaf10621063a4a50d2c8"
+    },
+    {
+      "name": "domain-driven-design",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/domain-driven-design",
+      "licence": "MIT",
+      "sha256": "9046b44c7d8506fe18c168100f664c865ad78987a33891186ebfdc27b152099d"
+    },
+    {
+      "name": "spring-modulith",
+      "pack": "spring",
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "commit": "073e445f63d1566cc93a8152b33521abeab345a5",
+      "path": "skills/spring-boot-4/spring-modulith",
+      "licence": "MIT",
+      "sha256": "7d7054a9554de36c978e2139a7de43c68c4a40af435d7544a69a3ef3a118f3c0"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "pack": "react",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/react-best-practices",
+      "licence": "MIT",
+      "sha256": "cbc1af2c7f4d5e374141c5d70c7d93f345756bc02c769dc4fcf9c8b01e642467"
+    },
+    {
+      "name": "web-design-guidelines",
+      "pack": "react",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/web-design-guidelines",
+      "licence": "MIT",
+      "sha256": "7b3852c53d4cb93b8557a713bcf2de265fc9d1e8e00c0023fcc69c0f0968ac26"
+    },
+    {
+      "name": "frontend-design",
+      "pack": "react",
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/frontend-design",
+      "licence": "Apache-2.0",
+      "sha256": "172a5ad4b6df742934f7cfc298d188f5427173dda135ca675da39d06c8a4eb9a"
+    },
+    {
+      "name": "playwright-cli",
+      "pack": "react",
+      "repo": "microsoft/playwright-cli",
+      "commit": "d959ce0253a77c2d3762a7d723991c27b42911b4",
+      "path": "skills/playwright-cli",
+      "licence": "Apache-2.0",
+      "sha256": "b69f8a061e26fa1febce45b49ead28a00672ee2ba0c3d598232f987455ce60db"
+    }
+  ]
+}

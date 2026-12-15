@@ -1,0 +1,16 @@
+{
+  "name": "spring-react-agent-skills",
+  "owner": {
+    "name": "cosmic-realm"
+  },
+  "metadata": {
+    "description": "Curated agent skills for Java, Spring Boot and React: debugging, TDD, review, JPA, REST, security, UI and browser testing."
+  },
+  "plugins": [
+    {
+      "name": "spring-react-agent-skills",
+      "source": "./",
+      "description": "Curated agent skills for Java, Spring Boot and React: debugging, TDD, review, JPA, REST, security, UI and browser testing."
+    }
+  ]
+}
