@@ -12,9 +12,10 @@ const update = process.argv.includes('--update');
 const errors = [];
 const HIDDEN = /[​-‏‪-‮⁠-⁤\u{e0000}-\u{e007f}]/u;
 
+// Reads one-line, folded (>) and plain multi-line YAML descriptions.
 function description(fm) {
-  const m = fm.match(/^description:[ \t]*(?:[>|]-?[ \t]*\r?\n((?:[ \t]+.*(?:\r?\n|$))+)|(.+))/m);
-  return m ? (m[1] || m[2]).replace(/\s+/g, ' ').trim() : '';
+  const m = fm.match(/^description:(.*(?:\r?\n[ \t]+.*)*)/m);
+  return m ? m[1].replace(/^\s*[>|][+-]?\s*\r?\n/, '').replace(/\s+/g, ' ').trim() : '';
 }
 
 const onDisk = fs.readdirSync(path.join(ROOT, 'skills')).sort();
@@ -34,8 +35,10 @@ for (const s of data.skills) {
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s.name) || s.name.length > 64) bad('invalid name');
   if (!desc || desc.length > 1024) bad(`description length ${desc.length}, must be 1 to 1024`);
   if (Buffer.byteLength(text) > 24000) bad('SKILL.md is over 24,000 bytes');
-  if (!fs.existsSync(path.join(dir, 'UPSTREAM-LICENSE.txt'))) bad('no UPSTREAM-LICENSE.txt');
-  if (!/^[0-9a-f]{40}$/.test(s.commit)) bad('commit is not a full SHA');
+  if (!s.original) {
+    if (!fs.existsSync(path.join(dir, 'UPSTREAM-LICENSE.txt'))) bad('no UPSTREAM-LICENSE.txt');
+    if (!/^[0-9a-f]{40}$/.test(s.commit)) bad('commit is not a full SHA');
+  }
   for (const f of fs.readdirSync(dir, { recursive: true })) {
     const p = path.join(dir, f);
     if (fs.statSync(p).isFile() && HIDDEN.test(fs.readFileSync(p, 'utf8'))) bad(`hidden characters in ${f}`);

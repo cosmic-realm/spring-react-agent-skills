@@ -55,6 +55,51 @@
       "sha256": "333b0ad39dced724de47dece7a62a5f35a884ae42c3edee702f2dcee12d59979"
     },
     {
+      "name": "grilling",
+      "pack": "vibe",
+      "repo": "mattpocock/skills",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "path": "skills/productivity/grilling",
+      "licence": "MIT",
+      "sha256": "24df7f474bd48e7a4b38bdbbb19737353803630096f69bd9880681bc617a3d57"
+    },
+    {
+      "name": "spec-driven-development",
+      "pack": "vibe",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/spec-driven-development",
+      "licence": "MIT",
+      "sha256": "7c36c2f9f02142148ecf8bb1dedfe1855a9437d7a583ae5ea44ecd5331123390"
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "pack": "vibe",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/planning-and-task-breakdown",
+      "licence": "MIT",
+      "sha256": "1b8f36828a513f54d7c61de7ee649951d3dbf64d24c79071a0062ad578811f20"
+    },
+    {
+      "name": "incremental-implementation",
+      "pack": "vibe",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/incremental-implementation",
+      "licence": "MIT",
+      "sha256": "d4fd918c4c2c1c2959098f7888dd42a497ab44143e4e6fa8a2f9984ced048bff"
+    },
+    {
+      "name": "source-driven-development",
+      "pack": "vibe",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/source-driven-development",
+      "licence": "MIT",
+      "sha256": "8cb9adcfaf04303c8042ac8427fc25aa8a40f146d548306fd8322d37867a335f"
+    },
+    {
       "name": "spring-data-jpa",
       "pack": "spring",
       "repo": "rrezartprebreza/spring-boot-skills",
@@ -197,6 +242,60 @@
       "path": "skills/playwright-cli",
       "licence": "Apache-2.0",
       "sha256": "b69f8a061e26fa1febce45b49ead28a00672ee2ba0c3d598232f987455ce60db"
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "pack": "react",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/frontend-ui-engineering",
+      "licence": "MIT",
+      "sha256": "081d2b1097b221859b2b6cdead4752ae2bef369a7e350aefc29bfd7971b31a14"
+    },
+    {
+      "name": "accessibility-engineering",
+      "pack": "react",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/accessibility-engineering",
+      "licence": "MIT",
+      "sha256": "306c0e53585a673542fd164977c88d5654d53facfca50b8c2d23d707d2fa9b1e"
+    },
+    {
+      "name": "vercel-composition-patterns",
+      "pack": "react",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/composition-patterns",
+      "licence": "MIT",
+      "sha256": "e8e14206d6257599e1b0f9186cb633a5077a289423b523788b574084a4d13cb6"
+    },
+    {
+      "name": "vercel-react-view-transitions",
+      "pack": "react",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/react-view-transitions",
+      "licence": "MIT",
+      "sha256": "11686ba8b9913ebe555443d0a6d8e7b72e7ae961d9ae4a2aafd90adb50d36a58"
+    },
+    {
+      "name": "dsa-coach",
+      "pack": "dsa",
+      "repo": "cosmic-realm/spring-react-agent-skills",
+      "path": "skills/dsa-coach",
+      "licence": "MIT",
+      "original": true,
+      "sha256": "b5aff2d955e574b63e6c793086fc10528ca9d10b579347c04fe3eae39aa9ebde"
+    },
+    {
+      "name": "dsa-java",
+      "pack": "dsa",
+      "repo": "cosmic-realm/spring-react-agent-skills",
+      "path": "skills/dsa-java",
+      "licence": "MIT",
+      "original": true,
+      "sha256": "7750f3d9b9e5bbac95630027920ea7256441cabbf8ca443be2df746029f7ac14"
     }
   ]
 }

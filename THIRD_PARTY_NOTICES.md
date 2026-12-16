@@ -1,6 +1,6 @@
 # Third-party notices
 
-The folders in `skills/` are copies from the projects below. The only change is an added `UPSTREAM-LICENSE.txt` in each folder; `vercel-react-best-practices` was also renamed from `react-best-practices` to match its skill name.
+The folders in `skills/` are copies from the projects below, except `dsa-coach` and `dsa-java`, which were written for this project and use its MIT licence. The only change to the copies is an added `UPSTREAM-LICENSE.txt` in each folder. The three `vercel-*` folders were also renamed to match their skill names.
 
 ## [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67)
 
@@ -12,13 +12,13 @@ The folders in `skills/` are copies from the projects below. The only change is 
 
 - Licence: MIT ([full text](licenses/mattpocock.txt))
 - Commit: `665a2d04a818b88e57e5f535f958794134857c25`
-- Skills: `diagnosing-bugs`, `tdd`, `codebase-design`
+- Skills: `diagnosing-bugs`, `tdd`, `codebase-design`, `grilling`
 
 ## [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488)
 
 - Licence: MIT ([full text](licenses/addyosmani.txt))
 - Commit: `57d90c8b288b6d87787e6451f24af6e095ef4488`
-- Skills: `code-review-and-quality`
+- Skills: `code-review-and-quality`, `spec-driven-development`, `planning-and-task-breakdown`, `incremental-implementation`, `source-driven-development`, `frontend-ui-engineering`, `accessibility-engineering`
 
 ## [rrezartprebreza/spring-boot-skills](https://github.com/rrezartprebreza/spring-boot-skills/tree/073e445f63d1566cc93a8152b33521abeab345a5)
 
@@ -30,7 +30,7 @@ The folders in `skills/` are copies from the projects below. The only change is 
 
 - Licence: MIT ([full text](licenses/vercel.txt))
 - Commit: `18e8440f8e9eebe072fe1617bf19af957e942a97`
-- Skills: `vercel-react-best-practices`, `web-design-guidelines`
+- Skills: `vercel-react-best-practices`, `web-design-guidelines`, `vercel-composition-patterns`, `vercel-react-view-transitions`
 - Note: the project states MIT in its README but has no licence file.
 
 ## [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0)
