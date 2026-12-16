@@ -19,7 +19,7 @@ const TOOLS = {
   antigravity: { project: ['.agents', 'skills'], global: ['.gemini', 'config', 'skills'] },
 };
 
-const HELP = `Install agent skills for Java, Spring Boot and React.
+const HELP = `Install agent skills for Java, Spring Boot, React, web UI, motion, DSA and vibe coding.
 
 Usage: npx github:cosmic-realm/spring-react-agent-skills [options]
 

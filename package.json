@@ -1,12 +1,23 @@
 {
   "name": "spring-react-agent-skills",
-  "version": "1.0.0",
-  "description": "Curated agent skills for Java, Spring Boot and React. Works with Claude Code, Codex, Antigravity and Gemini CLI.",
+  "version": "1.1.0",
+  "description": "Curated agent skills for Java, Spring Boot, React, web UI, motion, DSA and vibe coding. Works with Claude Code, Codex, Antigravity and Gemini CLI.",
   "license": "MIT",
   "type": "commonjs",
-  "bin": { "spring-react-agent-skills": "bin/install.js" },
-  "files": ["bin", "lib", "skills", "licenses", "sources.json", "THIRD_PARTY_NOTICES.md"],
-  "engines": { "node": ">=18" },
+  "bin": {
+    "spring-react-agent-skills": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "skills",
+    "licenses",
+    "sources.json",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "verify": "node scripts/verify.js",
     "test": "node scripts/verify.js && node --test test/install.test.js"

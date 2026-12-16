@@ -4,13 +4,13 @@
     "name": "cosmic-realm"
   },
   "metadata": {
-    "description": "Curated agent skills for Java, Spring Boot and React: debugging, TDD, review, JPA, REST, security, UI and browser testing."
+    "description": "Curated agent skills for Java, Spring Boot, React, web UI, motion, DSA and vibe coding. Works with Claude Code, Codex, Antigravity and Gemini CLI."
   },
   "plugins": [
     {
       "name": "spring-react-agent-skills",
       "source": "./",
-      "description": "Curated agent skills for Java, Spring Boot and React: debugging, TDD, review, JPA, REST, security, UI and browser testing."
+      "description": "Curated agent skills for Java, Spring Boot, React, web UI, motion, DSA and vibe coding. Works with Claude Code, Codex, Antigravity and Gemini CLI."
     }
   ]
 }

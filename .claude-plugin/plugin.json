@@ -1,7 +1,7 @@
 {
   "name": "spring-react-agent-skills",
-  "version": "1.0.0",
-  "description": "Curated agent skills for Java, Spring Boot and React: debugging, TDD, review, JPA, REST, security, UI and browser testing.",
+  "version": "1.1.0",
+  "description": "Curated agent skills for Java, Spring Boot, React, web UI, motion, DSA and vibe coding. Works with Claude Code, Codex, Antigravity and Gemini CLI.",
   "author": {
     "name": "cosmic-realm"
   },

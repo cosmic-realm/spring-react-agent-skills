@@ -55,6 +55,51 @@
       "sha256": "333b0ad39dced724de47dece7a62a5f35a884ae42c3edee702f2dcee12d59979"
     },
     {
+      "name": "grilling",
+      "pack": "vibe",
+      "repo": "mattpocock/skills",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "path": "skills/productivity/grilling",
+      "licence": "MIT",
+      "sha256": "24df7f474bd48e7a4b38bdbbb19737353803630096f69bd9880681bc617a3d57"
+    },
+    {
+      "name": "spec-driven-development",
+      "pack": "vibe",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/spec-driven-development",
+      "licence": "MIT",
+      "sha256": "7c36c2f9f02142148ecf8bb1dedfe1855a9437d7a583ae5ea44ecd5331123390"
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "pack": "vibe",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/planning-and-task-breakdown",
+      "licence": "MIT",
+      "sha256": "1b8f36828a513f54d7c61de7ee649951d3dbf64d24c79071a0062ad578811f20"
+    },
+    {
+      "name": "incremental-implementation",
+      "pack": "vibe",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/incremental-implementation",
+      "licence": "MIT",
+      "sha256": "d4fd918c4c2c1c2959098f7888dd42a497ab44143e4e6fa8a2f9984ced048bff"
+    },
+    {
+      "name": "source-driven-development",
+      "pack": "vibe",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/source-driven-development",
+      "licence": "MIT",
+      "sha256": "8cb9adcfaf04303c8042ac8427fc25aa8a40f146d548306fd8322d37867a335f"
+    },
+    {
       "name": "spring-data-jpa",
       "pack": "spring",
       "repo": "rrezartprebreza/spring-boot-skills",
@@ -197,6 +242,177 @@
       "path": "skills/playwright-cli",
       "licence": "Apache-2.0",
       "sha256": "b69f8a061e26fa1febce45b49ead28a00672ee2ba0c3d598232f987455ce60db"
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "pack": "react",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/frontend-ui-engineering",
+      "licence": "MIT",
+      "sha256": "081d2b1097b221859b2b6cdead4752ae2bef369a7e350aefc29bfd7971b31a14"
+    },
+    {
+      "name": "accessibility-engineering",
+      "pack": "react",
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "path": "skills/accessibility-engineering",
+      "licence": "MIT",
+      "sha256": "306c0e53585a673542fd164977c88d5654d53facfca50b8c2d23d707d2fa9b1e"
+    },
+    {
+      "name": "vercel-composition-patterns",
+      "pack": "react",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/composition-patterns",
+      "licence": "MIT",
+      "sha256": "e8e14206d6257599e1b0f9186cb633a5077a289423b523788b574084a4d13cb6"
+    },
+    {
+      "name": "vercel-react-view-transitions",
+      "pack": "react",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/react-view-transitions",
+      "licence": "MIT",
+      "sha256": "11686ba8b9913ebe555443d0a6d8e7b72e7ae961d9ae4a2aafd90adb50d36a58"
+    },
+    {
+      "name": "pick-ui-library",
+      "pack": "react",
+      "repo": "emilkowalski/skills",
+      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "path": "skills/pick-ui-library",
+      "licence": "MIT",
+      "sha256": "164cf3b80fb4369538f10aba91724a137527ec319761f5009f2f9da5fbb85303"
+    },
+    {
+      "name": "break-ui",
+      "pack": "react",
+      "repo": "emilkowalski/skills",
+      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "path": "skills/break-ui",
+      "licence": "MIT",
+      "sha256": "d346dee1d5eb629317db6d6c124bdf6731ec5587e84c62a3909daa749e7a7c61"
+    },
+    {
+      "name": "fix-layout-shift",
+      "pack": "react",
+      "repo": "emilkowalski/skills",
+      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "path": "skills/fix-layout-shift",
+      "licence": "MIT",
+      "sha256": "0cea611de1e6914c24ee178b56fb5a43728f6cfebf96d67d6ee3f6d3e4b7d3c2"
+    },
+    {
+      "name": "animate",
+      "pack": "motion",
+      "repo": "emilkowalski/skills",
+      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "path": "skills/animate",
+      "licence": "MIT",
+      "sha256": "b198c9fd560b7e8918ebb537d1cf09e4618cde41e6fdfaf9b289e0901264fcce"
+    },
+    {
+      "name": "choreograph",
+      "pack": "motion",
+      "repo": "emilkowalski/skills",
+      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "path": "skills/choreograph",
+      "licence": "MIT",
+      "sha256": "a3c0bfb3631fbb84c5db06d1ca2764513e8e834ab244680b9fc35115ea662478"
+    },
+    {
+      "name": "review-animations",
+      "pack": "motion",
+      "repo": "emilkowalski/skills",
+      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "path": "skills/review-animations",
+      "licence": "MIT",
+      "sha256": "e86b0d5c0dbceaabef2a05d7382823fb2acd2e8a1e388fccc229fe3de539e4c3"
+    },
+    {
+      "name": "animation-performance",
+      "pack": "motion",
+      "repo": "emilkowalski/skills",
+      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "path": "skills/animation-performance",
+      "licence": "MIT",
+      "sha256": "43c6a9451271abc7b1763a22e093e737e3eb5bc7cd177fe357964bd737284b42"
+    },
+    {
+      "name": "gsap-core",
+      "pack": "motion",
+      "repo": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "path": "skills/gsap-core",
+      "licence": "MIT",
+      "sha256": "8871e59db30c65f1df72f14bbd2397a313786302a9904e0a9d3771b04e1e3f70"
+    },
+    {
+      "name": "gsap-timeline",
+      "pack": "motion",
+      "repo": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "path": "skills/gsap-timeline",
+      "licence": "MIT",
+      "sha256": "2c2bc71987096197b010ac80b6ebd58e9a4d2702d91ae6507cca49506a7a4643"
+    },
+    {
+      "name": "gsap-scrolltrigger",
+      "pack": "motion",
+      "repo": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "path": "skills/gsap-scrolltrigger",
+      "licence": "MIT",
+      "sha256": "5919589c16e22b915d08833a706b0ac849340fe506364f8d26b5a97670ecdd87"
+    },
+    {
+      "name": "gsap-react",
+      "pack": "motion",
+      "repo": "greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "path": "skills/gsap-react",
+      "licence": "MIT",
+      "sha256": "58017d54a7b8fa2a33e58f3a3b77f7b59a92bf74c6af53addc727a954e3c99aa"
+    },
+    {
+      "name": "motion-graphics",
+      "pack": "motion",
+      "repo": "cosmic-realm/spring-react-agent-skills",
+      "path": "skills/motion-graphics",
+      "licence": "MIT",
+      "original": true,
+      "sha256": "f966c635d9105cb4c6bff22a2bb26a107feb0c21bbc250af012b6d5d983cc1e6"
+    },
+    {
+      "name": "humanizer",
+      "pack": "writing",
+      "repo": "blader/humanizer",
+      "commit": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
+      "path": "skills/humanizer",
+      "licence": "MIT",
+      "sha256": "98937b1c8ff29bc1e2242e3a50fe233106cd664952d187e6c13e54c4e98034db"
+    },
+    {
+      "name": "dsa-coach",
+      "pack": "dsa",
+      "repo": "cosmic-realm/spring-react-agent-skills",
+      "path": "skills/dsa-coach",
+      "licence": "MIT",
+      "original": true,
+      "sha256": "b5aff2d955e574b63e6c793086fc10528ca9d10b579347c04fe3eae39aa9ebde"
+    },
+    {
+      "name": "dsa-java",
+      "pack": "dsa",
+      "repo": "cosmic-realm/spring-react-agent-skills",
+      "path": "skills/dsa-java",
+      "licence": "MIT",
+      "original": true,
+      "sha256": "7750f3d9b9e5bbac95630027920ea7256441cabbf8ca443be2df746029f7ac14"
     }
   ]
 }
