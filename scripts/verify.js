@@ -10,7 +10,8 @@ const FILE = path.join(ROOT, 'sources.json');
 const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
 const update = process.argv.includes('--update');
 const errors = [];
-const HIDDEN = /[​-‏‪-‮⁠-⁤\u{e0000}-\u{e007f}]/u;
+// A zero-width joiner (‍) is allowed only between two emoji, where it is part of the emoji.
+const HIDDEN = /[​‌‎‏‪-‮⁠-⁤\u{e0000}-\u{e007f}]|(?<![\p{Extended_Pictographic}\p{Emoji_Modifier}️])‍|‍(?!\p{Extended_Pictographic})/u;
 
 // Reads one-line, folded (>) and plain multi-line YAML descriptions.
 function description(fm) {

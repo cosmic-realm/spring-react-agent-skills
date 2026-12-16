@@ -1,6 +1,6 @@
 # Third-party notices
 
-The folders in `skills/` are copies from the projects below, except `dsa-coach` and `dsa-java`, which were written for this project and use its MIT licence. The only change to the copies is an added `UPSTREAM-LICENSE.txt` in each folder. The three `vercel-*` folders were also renamed to match their skill names.
+The folders in `skills/` are copies from the projects below, except `dsa-coach`, `dsa-java` and `motion-graphics`, which were written for this project and use its MIT licence. The only change to the copies is an added `UPSTREAM-LICENSE.txt` in each folder. The three `vercel-*` folders were also renamed to match their skill names.
 
 ## [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67)
 
@@ -44,3 +44,22 @@ The folders in `skills/` are copies from the projects below, except `dsa-coach` 
 - Licence: Apache-2.0 ([full text](licenses/playwright-cli.txt))
 - Commit: `d959ce0253a77c2d3762a7d723991c27b42911b4`
 - Skills: `playwright-cli`
+
+## [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/8660acef2380863cd8a6f40febd208e4f396d0d2)
+
+- Licence: MIT ([full text](licenses/emilkowalski.txt))
+- Commit: `8660acef2380863cd8a6f40febd208e4f396d0d2`
+- Skills: `pick-ui-library`, `break-ui`, `fix-layout-shift`, `animate`, `choreograph`, `review-animations`, `animation-performance`
+
+## [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760)
+
+- Licence: MIT ([full text](licenses/greensock.txt))
+- Commit: `aed9cfd3277740755f6bfc1155c7aa645403b760`
+- Skills: `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-react`
+- Note: this covers the skills. The GSAP library has its own free licence: https://gsap.com/standard-license
+
+## [blader/humanizer](https://github.com/blader/humanizer/tree/a7d8ee075f06e624024beac0d4485b179a5e16ab)
+
+- Licence: MIT ([full text](licenses/humanizer.txt))
+- Commit: `a7d8ee075f06e624024beac0d4485b179a5e16ab`
+- Skills: `humanizer`
